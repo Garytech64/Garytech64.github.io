@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GaryTech | Gary Aitken – IT Support &amp; Infrastructure</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border-bottom: 1px solid #334155;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+    h1 { font-size: 2.5rem; color: #f8fafc; margin-bottom: 10px; }
+    header p { max-width: 680px; margin: 0 auto 24px; color: #94a3b8; font-size: 1.1rem; }
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin: 6px;
+    }
+    .btn-outline {
+      background: transparent;
+      color: #38bdf8;
+      border: 1px solid #38bdf8;
+    }
+    main { max-width: 1000px; margin: 40px auto; padding: 0 24px; }
+    h2 {
+      font-size: 1.5rem;
+      color: #f8fafc;
+      margin-bottom: 20px;
+      border-left: 4px solid #38bdf8;
+      padding-left: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { color: #38bdf8; margin-bottom: 8px; font-size: 1.15rem; }
+    .card p, .card li { color: #cbd5e1; font-size: 0.95rem; }
+    .card ul { margin-left: 18px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+    .card a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      border-top: 1px solid #334155;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  nav{background:#0b1120;border-bottom:1px solid #334155;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}nav .brand{color:#38bdf8;font-weight:700;font-size:1.1rem;text-decoration:none}nav .links a{color:#cbd5e1;text-decoration:none;margin-left:20px;font-weight:500}nav .links a:hover,nav .links a.active{color:#38bdf8}
+  </style>
+</head>
+<body>
+  <nav><a class="brand" href="index.html">GARYTECH</a><div class="links"><a href="index.html" class="active">Home</a><a href="labs.html">Lab Projects</a></div></nav>
+
+
+  <header>
+    <div class="badge">GARYTECH</div>
+    <h1>Gary Aitken</h1>
+    <p>2nd &amp; 3rd Line IT Support &amp; Infrastructure Engineer &bull; 11+ years supporting Windows Server, Active Directory, Microsoft 365, virtualisation, and enterprise networking in Aberdeenshire &amp; Remote UK.</p>
+    <a class="btn" href="mailto:garytech4@outlook.com">Email Me</a>
+    <a class="btn btn-outline" href="https://www.linkedin.com/in/gary-aitken-187120381" target="_blank">LinkedIn Profile</a>
+  </header>
+
+  <main>
+    <h2>Core Technical Stack</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Systems &amp; Cloud</h3>
+        <ul>
+          <li>Windows Server, Active Directory, DNS, DHCP, Group Policy</li>
+          <li>Microsoft 365, Entra ID, Intune, SCCM / MCM, BitLocker</li>
+          <li>Windows 10/11 enterprise rollouts &amp; patching</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Networking &amp; Security</h3>
+        <ul>
+          <li>Cisco IOSv routers &amp; switches (VLANs, STP, OSPF, EtherChannel, ACLs, SSHv2)</li>
+          <li>Sophos Firewall (NAT, routing, packet capture)</li>
+          <li>TCP/IP, VPN &amp; DNS troubleshooting</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Virtualisation &amp; Automation</h3>
+        <ul>
+          <li>VMware Workstation / vSphere, Hyper-V, Veeam backups</li>
+          <li>PowerShell scripting, SQL Server querying &amp; reporting</li>
+          <li>Ubuntu Server (Apache, SSH, UFW, Netplan)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Featured Lab &amp; Engineering Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>PowerShell PC Replacement Toolkit</h3>
+        <p>Modular 14-script PowerShell toolkit simulating an MSP PC migration workflow: hardware/disk/network/software inventory, Robocopy profile capture, portable restore packaging, and CSV audit logging (verified 6.12 GB restore).</p>
+        <p style="margin-top:12px;"><a href="https://www.linkedin.com/pulse/building-powershell-pc-migration-toolkit-gary-aitken-9ifhe/" target="_blank">Read Write-Up &rarr;</a></p>
+      </div>
+      <div class="card">
+        <h3>Multi-Subnet GNS3 &amp; Sophos Lab</h3>
+        <p>Full enterprise test network combining Cisco OSPF routers, Layer 3 switch SVIs, Rapid STP, LACP EtherChannel, ACLs, Sophos Firewall, Ubuntu Server, and Windows clients in VMware Workstation.</p>
+      </div>
+      <div class="card">
+        <h3>Local AI &amp; App Support Sandboxes</h3>
+        <p>Offline local LLM hosting via Ollama, plus Windows/SQL Server troubleshooting labs (IIS, ASP.NET, TCP 1433, transactional updates, and locking diagnostics).</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 GaryTech &bull; Ellon, Aberdeenshire &bull; Hosted on Ubuntu Server + Apache
+  </footer>
+
+</body>
+</html>
