@@ -12,6 +12,17 @@
       color: #e2e8f0;
       line-height: 1.6;
     }
+    nav {
+      background: #0b1120;
+      border-bottom: 1px solid #334155;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand { color: #38bdf8; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+    nav .links a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-weight: 500; }
+    nav .links a:hover, nav .links a.active { color: #38bdf8; }
     header {
       background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
       border-bottom: 1px solid #334155;
@@ -78,12 +89,17 @@
       color: #64748b;
       font-size: 0.9rem;
     }
-  nav{background:#0b1120;border-bottom:1px solid #334155;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}nav .brand{color:#38bdf8;font-weight:700;font-size:1.1rem;text-decoration:none}nav .links a{color:#cbd5e1;text-decoration:none;margin-left:20px;font-weight:500}nav .links a:hover,nav .links a.active{color:#38bdf8}
   </style>
 </head>
 <body>
-  <nav><a class="brand" href="index.html">GARYTECH</a><div class="links"><a href="index.html" class="active">Home</a><a href="labs.html">Lab Projects</a></div></nav>
 
+  <nav>
+    <a class="brand" href="index.html">GARYTECH</a>
+    <div class="links">
+      <a href="index.html" class="active">Home</a>
+      <a href="labs.html">Lab Projects</a>
+    </div>
+  </nav>
 
   <header>
     <div class="badge">GARYTECH</div>
@@ -128,11 +144,11 @@
         <h3>PowerShell PC Replacement Toolkit</h3>
         <p>Modular 14-script PowerShell toolkit simulating an MSP PC migration workflow: hardware/disk/network/software inventory, Robocopy profile capture, portable restore packaging, and CSV audit logging (verified 6.12 GB restore).</p>
         <p style="margin-top:12px;"><a href="https://www.linkedin.com/pulse/building-powershell-pc-migration-toolkit-gary-aitken-9ifhe/" target="_blank">Read Write-Up &rarr;</a></p>
+        <p style="margin-top:6px;"><a href="https://github.com/Garytech64/windows-migration-toolkit" target="_blank">View Code on GitHub &rarr;</a></p>
       </div>
       <div class="card">
         <h3>Multi-Subnet GNS3 &amp; Sophos Lab</h3>
         <p>Full enterprise test network combining Cisco OSPF routers, Layer 3 switch SVIs, Rapid STP, LACP EtherChannel, ACLs, Sophos Firewall, Ubuntu Server, and Windows clients in VMware Workstation.</p>
-        <p style="margin-top:6px;"><a href="https://github.com/Garytech64/windows-migration-toolkit" target="_blank">View Code on GitHub &rarr;</a></p>
       </div>
       <div class="card">
         <h3>Local AI &amp; App Support Sandboxes</h3>
@@ -142,6 +158,8 @@
   </main>
 
   <footer>
-    &copy; 2026 GaryTech &bull; Ellon, Aberdeenshire &bull; Hosted on Github Pages.
+    &copy; 2026 GaryTech &bull; Ellon, Aberdeenshire &bull; Hosted on GitHub Pages
+  </footer>
+
 </body>
 </html>
